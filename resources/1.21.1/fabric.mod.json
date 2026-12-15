@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "legacy_hotbar_keybinds",
+  "version": "1.0.0+1.21.1",
+  "name": "Legacy Hotbar Keybinds",
+  "description": "Shows your keybinds on all nine hotbar slots. Press I to toggle the labels.\n\nMade by testmaster7\nDiscord • discord.gg/1989xcpvp",
+  "authors": [
+    "testmaster7"
+  ],
+  "contact": {
+    "homepage": "https://discord.gg/1989xcpvp",
+    "sources": "https://github.com/testmaster7/Legacy-Hotbar-Keybinds",
+    "issues": "https://github.com/testmaster7/Legacy-Hotbar-Keybinds/issues"
+  },
+  "icon": "assets/legacy_hotbar_keybinds/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.testmaster7.hotbar.Hotbar"
+    ]
+  },
+  "mixins": [
+    "legacy_hotbar_keybinds.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
